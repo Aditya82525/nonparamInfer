@@ -1,0 +1,23 @@
+Package: nonparamInfer
+Title: Non-Parametric Statistical Inference and KDE Visualization
+Version: 1.0.0
+Authors@R: 
+    person("Your", "Name", email = "you@example.com", role = c("aut", "cre"))
+Description: Provides a unified, clean interface to the most widely used 
+    non-parametric hypothesis tests including Wilcoxon rank-sum, Wilcoxon 
+    signed-rank, Kruskal-Wallis, Friedman, Kolmogorov-Smirnov, Spearman 
+    correlation, and Kendall's tau. Also includes a flexible kernel density 
+    estimation (KDE) visualization function supporting Gaussian, Epanechnikov, 
+    and Uniform kernels. All functions return tidy, named lists with the test 
+    statistic, p-value, method name, and a formatted print method.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.3
+Imports:
+    graphics,
+    stats,
+    grDevices
+Suggests:
+    testthat (>= 3.0.0)
+Config/testthat/edition: 3
